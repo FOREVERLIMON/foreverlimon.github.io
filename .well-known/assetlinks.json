@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.foreverlimon.twa",
+        "sha256_cert_fingerprints": ["19:D8:19:67:4D:25:8E:5E:40:8A:D0:72:EB:29:43:35:89:F4:9B:4F:F8:00:D5:D7:72:A7:EE:97:B6:E6:06:3E"]
+      }
+    }]
